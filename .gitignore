@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+palette.json
+*.local.png
+output/
